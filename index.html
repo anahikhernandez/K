@@ -3,40 +3,94 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Karola's Nails - Página</title>
+  <title>Karola's Nails — Salón de uñas y belleza</title>
+  <meta name="description" content="Karola's Nails: diseños de uñas, estilo y tendencias para que te veas y te sientas increíble. Solicita tu cita o visita nuestro catálogo." />
+
+  <!-- Social / SEO -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Karola's Nails — Salón de uñas y belleza" />
+  <meta property="og:description" content="Diseños de uñas y servicios de belleza. Solicita cita o explora nuestro catálogo." />
+  <meta property="og:url" content="https://karolasnails.example/" />
+  <meta property="og:image" content="assets/images/og-image.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <link rel="icon" href="assets/favicon.ico" />
   <link rel="stylesheet" href="assets/css/styles.css" />
+
+  <!-- Consider preloading the main stylesheet if critical:
+       <link rel="preload" href="assets/css/styles.css" as="style" onload="this.rel='stylesheet'"> -->
 </head>
 <body>
-  <header class="site-header">
-    <h1 class="brand">Karola's Nails</h1>
-    <p class="subtitle">Donde nuestra creatividad fluye para transformar.</p>
+  <a class="skip-link" href="#main-content">Saltar al contenido</a>
+
+  <header class="site-header" role="banner">
+    <div class="header-inner">
+      <h1 class="brand">Karola's Nails</h1>
+      <p class="subtitle">Donde nuestra creatividad fluye para transformar.</p>
+
+      <nav class="main-nav" role="navigation" aria-label="Menú principal">
+        <ul>
+          <li><a href="catalog.html">Catálogo</a></li>
+          <li><a href="citas.html">Solicitar cita</a></li>
+        </ul>
+      </nav>
+    </div>
   </header>
 
-  <main class="container">
-    <div class="cta-row">
+  <main id="main-content" class="container" role="main" aria-labelledby="main-heading">
+    <h2 id="main-heading" class="visually-hidden">Página principal</h2>
+
+    <div class="cta-row" role="region" aria-label="Acciones principales">
       <a class="btn" href="catalog.html">Ver catálogo</a>
       <a class="btn outline" href="citas.html">Solicitar cita</a>
-      <a class="btn outline locate" href="#" id="find-location">Encontrar ubicación</a>
+      <button class="btn outline locate" id="find-location" type="button" aria-label="Encontrar ubicación">Encontrar ubicación</button>
     </div>
 
-    <section class="info">
-      <h2>Sobre nosotros</h2>
-      <p>Donde la belleza, el estilo y las tendencias se unen. Creamos diseños de uñas que destacan y
-        transformamos tu cabello con las últimas tendencias para que luzcas y te sientas increíble. Tu mejor versión comienza aquí.</p>
+    <section class="info" aria-labelledby="about-heading">
+      <h2 id="about-heading">Sobre nosotros</h2>
+      <p>Donde la belleza, el estilo y las tendencias se unen. Creamos diseños de uñas que destacan y transformamos tu cabello con las últimas tendencias para que luzcas y te sientas increíble. Tu mejor versión comienza aquí.</p>
     </section>
   </main>
 
-  <footer class="site-footer">
-    <div class="socials">
-      <a class="social" href="https://www.instagram.com/karolas.nails?igsh=MWk4aHYzN2c5aG50Zg==" target="_blank" rel="noopener">Instagram</a>
-      <a class="social" https://www.facebook.com/share/1BiseB43sM/" target="_blank" rel="noopener">Facebook</a>
-      <a class="social" href="https://tiktok.com/@tuusuario" target="_blank" rel="noopener">TikTok</a>
-      <a class="social" href="https://wa.me/message/NMGDU2ONREUEK1" target="_blank" rel="noopener">WhatsApp</a>
-      <a class="social" href="Karolasnailsgt@gmail.com">Correo</a>
+  <footer class="site-footer" role="contentinfo">
+    <div class="socials" aria-label="Redes sociales">
+      <a class="social" href="https://www.instagram.com/karolas.nails" target="_blank" rel="noopener noreferrer" aria-label="Instagram de Karola's Nails">Instagram</a>
+      <a class="social" href="https://www.facebook.com/share/1BiseB43sM/" target="_blank" rel="noopener noreferrer" aria-label="Facebook de Karola's Nails">Facebook</a>
+      <a class="social" href="https://tiktok.com/@tuusuario" target="_blank" rel="noopener noreferrer" aria-label="TikTok de Karola's Nails">TikTok</a>
+      <a class="social" href="https://wa.me/message/NMGDU2ONREUEK1" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp de Karola's Nails">WhatsApp</a>
+      <a class="social" href="mailto:Karolasnailsgt@gmail.com" aria-label="Enviar correo a Karola's Nails">Correo</a>
     </div>
-    <p>© <span id="year"></span> Karola's Nails. Todos los derechos reservados.</p>
+
+    <address class="contact" aria-label="Información de contacto">
+      <!-- If you have a physical address, include it here -->
+      <p>Contacto: <a href="mailto:Karolasnailsgt@gmail.com">Karolasnailsgt@gmail.com</a></p>
+    </address>
+
+    <p>© <time id="year" datetime="">Karola's Nails</time>. Todos los derechos reservados.</p>
   </footer>
 
-  <script src="assets/js/main.js"></script>
+  <!-- Structured data for search engines (adjust the properties to match your business) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BeautySalon",
+    "name": "Karola's Nails",
+    "description": "Diseños de uñas y servicios de belleza.",
+    "url": "https://karolasnails.example/",
+    "email": "mailto:Karolasnailsgt@gmail.com"
+  }
+  </script>
+
+  <script src="assets/js/main.js" defer></script>
+  <script>
+    // Small inline fallback to set the year (keeps markup accessible if main.js fails)
+    (function () {
+      var yearEl = document.getElementById('year');
+      if (!yearEl) return;
+      var y = new Date().getFullYear();
+      yearEl.textContent = y;
+      yearEl.setAttribute('datetime', y);
+    }());
+  </script>
 </body>
 </html>
