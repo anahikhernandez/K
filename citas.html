@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Solicitar cita - Karola's Nails</title>
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <h1 class="brand">Karola's Nails</h1>
+    <p class="subtitle">Rellena el formulario y nos pondremos en contacto.</p>
+  </header>
+
+  <main class="container">
+    <a class="link-back" href="index.html">← Volver</a>
+
+    <form id="appointment-form" class="form">
+      <label>
+        Nombre
+        <input type="text" name="name" required />
+      </label>
+
+      <label>
+        Teléfono
+        <input type="tel" name="phone" required />
+      </label>
+
+      <label>
+        Email
+        <input type="email" name="email" />
+      </label>
+
+      <label>
+        Servicio
+        <select name="service" required>
+          <option value="">Selecciona</option>
+          <option>Manicura</option>
+          <option>Pedicura</option>
+          <option>Uñas Acrílicas</option>
+        </select>
+      </label>
+
+      <div class="row">
+        <label>
+          Fecha
+          <input type="date" name="date" required />
+        </label>
+
+        <label>
+          Hora
+          <input type="time" name="time" required />
+        </label>
+      </div>
+
+      <label>
+        Comentarios
+        <textarea name="message" rows="3"></textarea>
+      </label>
+
+      <button type="submit" class="btn">Enviar solicitud</button>
+    </form>
+
+    <p id="form-result" class="muted"></p>
+  </main>
+
+  <footer class="site-footer">
+    <p>© <span id="year-citas"></span> Karola's Nails.</p>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
